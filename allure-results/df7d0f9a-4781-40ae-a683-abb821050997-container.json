@@ -1,0 +1,1 @@
+{"uuid":"df7d0f9a-4781-40ae-a683-abb821050997","name":"com.store.tests.LoginTest.setup","children":["b30c218f-c753-4562-97b7-3ce7179ba0d7"],"description":"","befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1776549647643,"stop":1776549653771}],"afters":[],"start":1776549647643,"stop":1776549653771}

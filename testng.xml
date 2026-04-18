@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!-- Suite principal de automatización -->
+<suite name="Automation Suite">
+
+    <!-- Grupo de pruebas de Login -->
+    <test name="Login Tests">
+        <classes>
+            <!-- Clase que contiene los tests de login -->
+            <class name="com.store.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- Grupo de pruebas de Registro -->
+    <test name="Register Tests">
+        <classes>
+            <!-- Clase que contiene los tests de registro -->
+            <class name="com.store.tests.RegisterTest"/>
+        </classes>
+    </test>
+
+</suite>
