@@ -15,16 +15,6 @@ Incluye ejecución de pruebas automatizadas para diferentes módulos del sistema
 - GitHub Actions (CI/CD)
 - Page Object Model (POM)
 
-------------------------------------------
-## Estructura del proyecto
-
-src
-└── test
-├── java
-│ ├── com.store.pages # Page Object Model (Pages)
-│ ├── com.store.tests # Casos de prueba
-│ ├── com.store.utils # BaseTest y utilidades
-
 -----------------------------------------------
 
 ##  Casos de prueba automatizados
@@ -56,7 +46,7 @@ Durante la implementación se presentaron dificultades como:
 Por este motivo, el flujo de Order quedó parcialmente implementado y fuera del pipeline de ejecución automática, mientras se continúa su mejora en futuras iteraciones del proyecto.
 pero se hizo con gran esfuerzo 😔
 
-## 🧪 Data Driven Testing (Solo Ejemplos)
+##  Data Driven Testing (Solo Ejemplos)
 
 El proyecto incluye ejemplos de implementación de pruebas basadas en datos utilizando:
 
